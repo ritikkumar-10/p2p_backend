@@ -89,6 +89,7 @@ INSTALLED_APPS = [
     "drf_spectacular",
     "corsheaders",
     "django_celery_results",
+    "django.contrib.staticfiles",
     # "django_celery_beat",
     'drf_spectacular.contrib.rest_auth',
     # Your Project's Apps
